@@ -2,7 +2,7 @@
 
 ![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=26&duration=3000&pause=800&color=FACC15&center=true&vCenter=true&width=600&height=60&lines=Muhammed+Said;Frontend-first+Full-stack+Developer;Offline-first+%C2%B7+SaaS+%C2%B7+Motion+Design)
 
-**[Portfolio]((https://muhammadsaid.is-a.dev))** · **[Email](mailto:newmosaeed@gmail.com)**
+**[Portfolio](https://muhammadsaid.is-a.dev/)** · **[Email](mailto:newmosaeed@gmail.com)**
 
 ![Profile Views](https://komarev.com/ghpvc/?username=muhammadsaid16&color=FACC15&style=for-the-badge&label=PROFILE+VIEWS)
 
